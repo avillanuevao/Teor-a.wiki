@@ -34,18 +34,20 @@ Se encarga de ejecutar el caso de uso.
 | Post condición                               |                                              |
 #### Diagrama de casos de uso
 
-![[Pasted image 20240802090928.png]]
+![](https://raw.githubusercontent.com/avillanuevao/Teor-a/refs/heads/main/Imagen/Pasted%20image%2020240802090928.png)
+
 include: Implica que siempre que se ejecuta un caso de uso otro también como consecuencia.
 
 extend: Implica que siempre que se hace ejecuta un caso de uso puede que se ejecute o no otro como consecuencia.
 
 #### Diagrama de arquitectura
 
-![[Pasted image 20240802091033.png]]
+![](https://raw.githubusercontent.com/avillanuevao/Teor-a/refs/heads/main/Imagen/Pasted%20image%2020240802091033.png)
+
 
 En las vistas conviene hacer interfaces, para evitar que el controlador contenga la tecnología.
 
 
 #### Diagrama de secuencia
 
-![[Pasted image 20240802091806.png]]
+![](https://raw.githubusercontent.com/avillanuevao/Teor-a/refs/heads/main/Imagen/Pasted%20image%2020240802091806.png)
