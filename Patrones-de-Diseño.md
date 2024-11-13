@@ -120,7 +120,7 @@ NOTA: Este patrón puede complicar el hacer test unitarios por el fuerte acoplam
 
 NOTA: C++: Eliminar el constructor de copia y el =. 
 
-## Patrones Estructurales
+# Patrones Estructurales
 
 Como ensamblar objetos y clases en estructuras mas grandes manteniendo la flexibilidad y la eficiencia de la estructura. 
 
