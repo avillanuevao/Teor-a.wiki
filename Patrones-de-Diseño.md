@@ -308,11 +308,11 @@ Comunicación entre objetos.
 
 Otros nombres: Chain of Command, CoR. 
 
-    + **Proposito:** Tener una cadena de manejadores que decidiran si la solicitud que les ha llegado la procesan ellos o se la mandan al siguiente. 
++ **Proposito:** Tener una cadena de manejadores que decidiran si la solicitud que les ha llegado la procesan ellos o se la mandan al siguiente. 
 
-    + **Problema:** Tenemos una cadena secuencial de código que dependiendo de las solicitudes se continua o no con dicho procesamiento. 
++ **Problema:** Tenemos una cadena secuencial de código que dependiendo de las solicitudes se continua o no con dicho procesamiento. 
 
-    + **Solucion:** Tener una clase para cada parte del codigo secuencial, manejador, que solo se encargue de hacer una cosa y además contenga un elemento al siguiente elemento de la cadena. Cada manejador podra decidir si se continua o no con la secuencia. 
++ **Solucion:** Tener una clase para cada parte del codigo secuencial, manejador, que solo se encargue de hacer una cosa y además contenga un elemento al siguiente elemento de la cadena. Cada manejador podra decidir si se continua o no con la secuencia. 
 
 NOTA: Un manejador solo tendrá un método que será el que ejecute su parte secuencial del código. 
 NOTA: Estoy diviendo el trabajo en diferentes fases y cada fase 
@@ -323,11 +323,11 @@ NOTA: Estoy diviendo el trabajo en diferentes fases y cada fase
 
 Otros nombres: Orden, Action, Transaction 
 
-    + **Proposito:** Convertir una solicitud en un objeto independiente que contenga toda la información de dicha solicitud. 
++ **Proposito:** Convertir una solicitud en un objeto independiente que contenga toda la información de dicha solicitud. 
 
-    + **Problema: **Tengo una interfaz de la cual tengo diferentes implementaciones que solo se diferencian en una única cosa (ej, interfaz boton, boton OK, Cancel, Apply, Save...). 
++ **Problema: **Tengo una interfaz de la cual tengo diferentes implementaciones que solo se diferencian en una única cosa (ej, interfaz boton, boton OK, Cancel, Apply, Save...). 
 
-    + **Solucion:** Crear una interfaz que sea el comando, tendrá diferentes implementaciones dependiendo de lo que quiera realizar. 
++ **Solucion:** Crear una interfaz que sea el comando, tendrá diferentes implementaciones dependiendo de lo que quiera realizar. 
 
 USOS: 
 
@@ -345,11 +345,11 @@ NOTA: Puedo juntar varios comandos simples para hacer uno más complejo.
 
 ## Interpreter 
 
-    + **Proposito:** Definir la representación de un lenguaje. 
++ **Proposito:** Definir la representación de un lenguaje. 
 
-    + **Problema:** Un tipo de problema ocurre mucho en un dominio bien entendido. 
++ **Problema:** Un tipo de problema ocurre mucho en un dominio bien entendido. 
 
-    + **Solucion:** Definir el dominio como un lenguaje. Representar las reglas del dominio como oraciones del lenguaje, para poder interpretar dichas oraciones y resolver el problema. Cada regla se representará como una clase. 
++ **Solucion:** Definir el dominio como un lenguaje. Representar las reglas del dominio como oraciones del lenguaje, para poder interpretar dichas oraciones y resolver el problema. Cada regla se representará como una clase. 
 
 NOTA: Pasamos de un modelo de datos a otro (de un lenguaje a otro). Ej: lo que haciamos en SENSIA con coger los bits y transformarlos para hacer el getShutterState. 
 
@@ -357,11 +357,11 @@ NOTA: Pasamos de un modelo de datos a otro (de un lenguaje a otro). Ej: lo que h
 
 ## Iterator 
 
-    + **Proposito:** Recorrer una colección sin exponer su representación. 
++ **Proposito:** Recorrer una colección sin exponer su representación. 
 
-    + **Problema:** Querer extarer el comportamiento de recorrer una colección de la propia colección. 
++ **Problema:** Querer extarer el comportamiento de recorrer una colección de la propia colección. 
 
-    + **Solucion:** Crear una interfaz que sea la que defina el comportamiento del iterador. 
++ **Solucion:** Crear una interfaz que sea la que defina el comportamiento del iterador. 
 
  
 
@@ -369,11 +369,11 @@ NOTA: Pasamos de un modelo de datos a otro (de un lenguaje a otro). Ej: lo que h
 
 Otros nombres: Intermediary, Controller 
 
-    + **Proposito:** Controlar la comunicación entre objetos mediantte un objeto mediador. 
++ **Proposito:** Controlar la comunicación entre objetos mediantte un objeto mediador. 
 
-    + **Problema:** Muchas clases pueden comunicarse entre sí y con otras con una gran dependencia entre sí, complicando la comunicación en muchos casos. 
++ **Problema:** Muchas clases pueden comunicarse entre sí y con otras con una gran dependencia entre sí, complicando la comunicación en muchos casos. 
 
-    + **Solucion:** Crear un objeto mediador que sera el que se encargue de comunicar las diferentes clases entre sí desacoplando dichas clases y haciendolas más independientes. 
++ **Solucion:** Crear un objeto mediador que sera el que se encargue de comunicar las diferentes clases entre sí desacoplando dichas clases y haciendolas más independientes. 
 
 USOS: Se puede usar el patrón mediator cuando no se pueda reutilizar un componente de n programa porque es demasiado dependiende de otros componentes. 
 
@@ -385,11 +385,11 @@ NOTA: Con el tiempo puede convertirse en un Objeto Todopoderoso, que es un antip
 
 ## Memento 
 
-    + **Proposito:** Guardar y restaurar el estado previo de un objeto. 
++ **Proposito:** Guardar y restaurar el estado previo de un objeto. 
 
-    + **Problema:** Cuando debemos hacer la copia para poder restaurarla y desde que objeto deberíamos hacerla. 
++ **Problema:** Cuando debemos hacer la copia para poder restaurarla y desde que objeto deberíamos hacerla. 
 
-    + **Solucion:** La copia la originará el propietario del estado, objeto oriinador, y se almacenará en un objeto especial al que se llamara memento. Este objeto memento tendrá una interfaz que para los demás objetos solo podrán ver los metadatos de la instantanea pero el originador podrá acceder a todos los datos. También podremos almacenar estos mementos en unos objetos a los que llamaremos cuidadores quienes se encagará de mantener el historial del objeto y le devuelve el memento a la clase originadora para que pueda restaurar su estado (esta clase cuidadora trabajara con la interfaz, por lo que no podrá acceder a todos los datos). 
++ **Solucion:** La copia la originará el propietario del estado, objeto oriinador, y se almacenará en un objeto especial al que se llamara memento. Este objeto memento tendrá una interfaz que para los demás objetos solo podrán ver los metadatos de la instantanea pero el originador podrá acceder a todos los datos. También podremos almacenar estos mementos en unos objetos a los que llamaremos cuidadores quienes se encagará de mantener el historial del objeto y le devuelve el memento a la clase originadora para que pueda restaurar su estado (esta clase cuidadora trabajara con la interfaz, por lo que no podrá acceder a todos los datos). 
 
 NOTA: Tiene el mecanismo para restaurar el objeto en cada estado. Ej: cualquier programa de edición que tenga Ctrl+Z. 
 
@@ -397,11 +397,11 @@ NOTA: Tiene el mecanismo para restaurar el objeto en cada estado. Ej: cualquier 
 
 ## Null Object 
 
-    + **Proposito:** Encapsular la no instancia de un objeto. 
++ **Proposito:** Encapsular la no instancia de un objeto. 
 
-    + **Problema:** Tratar con un objeto null puede dar problemas por no tener ciertos elementos. 
++ **Problema:** Tratar con un objeto null puede dar problemas por no tener ciertos elementos. 
 
-    + **Solucion:** Crear un objeto heredado de la clase que quiero tener un objeto null que sustituirá al objeto null y será un objeto vacío que no hará nada (sus variables tendran valor por defecto y los métodos no haran nada). 
++ **Solucion:** Crear un objeto heredado de la clase que quiero tener un objeto null que sustituirá al objeto null y será un objeto vacío que no hará nada (sus variables tendran valor por defecto y los métodos no haran nada). 
 
  
 
@@ -409,21 +409,21 @@ NOTA: Tiene el mecanismo para restaurar el objeto en cada estado. Ej: cualquier 
 
 Otros nombres: Event-subscriber, Listener. 
 
-    + **Proposito:** Notificar a varios objetos sobre cualquier evento que le suceda a un objeto al que estan suscrito. 
++ **Proposito:** Notificar a varios objetos sobre cualquier evento que le suceda a un objeto al que estan suscrito. 
 
-    + **Problema:** Un objeto quiere recibir una notificación cuando a un objeto le ocurra un evento. 
++ **Problema:** Un objeto quiere recibir una notificación cuando a un objeto le ocurra un evento. 
 
-    + **Solucion:** Crear una interfaz subscriber que tendrán que implementar todos aquellos objetos que quieran recibir una notificación de un objeto. De esta forma si tengo varias formas de notificar serán compatibles entre sí. 
++ **Solucion:** Crear una interfaz subscriber que tendrán que implementar todos aquellos objetos que quieran recibir una notificación de un objeto. De esta forma si tengo varias formas de notificar serán compatibles entre sí. 
 
  
 
 ## Strategy 
 
-    + **Proposito:** Definir una familia de algoritmos en clases separadas y hacer sus objetos intercambiables. 
++ **Proposito:** Definir una familia de algoritmos en clases separadas y hacer sus objetos intercambiables. 
 
-    + **Problema:** Hay una clase que puede aplicar diferentes algoritmos pero esta clase ya es demasiado grande y hay problemas para agregar nuevos algoritmos ya que al cambiar alguno se rompen los demás. 
++ **Problema:** Hay una clase que puede aplicar diferentes algoritmos pero esta clase ya es demasiado grande y hay problemas para agregar nuevos algoritmos ya que al cambiar alguno se rompen los demás. 
 
-    + **Solucion:** Sacar cada algoritmo a una clase propia, estrategia, y en la clase original, contexto, tener una variable para almacenar cada una de las estategias. La clase estrategia implementará una interfaz comun a todas, de esta forma separar el contexto de las estrategias. 
++ **Solucion:** Sacar cada algoritmo a una clase propia, estrategia, y en la clase original, contexto, tener una variable para almacenar cada una de las estategias. La clase estrategia implementará una interfaz comun a todas, de esta forma separar el contexto de las estrategias. 
 
 USOS: 
 
@@ -442,11 +442,11 @@ NOTA: El que me usa no sabe que estrategia se esta aplicando.
 
 ## State 
 
-    + **Proposito:** Alterar su comportamiento cuando cambie su estado interno. 
++ **Proposito:** Alterar su comportamiento cuando cambie su estado interno. 
 
-    + **Problema:** La implementación de maquinas de estado finitas como if-else o como switch-case (cuando son maquinas de estados finitas con muchos estados, si tienen pocos no merece la pena). 
++ **Problema:** La implementación de maquinas de estado finitas como if-else o como switch-case (cuando son maquinas de estados finitas con muchos estados, si tienen pocos no merece la pena). 
 
-    + **Solucion:** Implementar cada uno de los estado como objetos independientes que implementen una interfaz común, State (dichos states pueden conocerse y transicionar de unos a otros). Tendre una clase que sea la encargada de tener el estado actual de la máquina. 
++ **Solucion:** Implementar cada uno de los estado como objetos independientes que implementen una interfaz común, State (dichos states pueden conocerse y transicionar de unos a otros). Tendre una clase que sea la encargada de tener el estado actual de la máquina. 
 
 NOTA: Cada estrategia resuelve un problema diferente. 
 
@@ -454,21 +454,21 @@ NOTA: Cada estrategia resuelve un problema diferente.
 
 ## Template Method 
 
-    + **Proposito:** Define el esqueleto de un algoritmo en la superclase y en la subclase sobreescribe los pasos sin cambiar la estructura. 
++ **Proposito:** Define el esqueleto de un algoritmo en la superclase y en la subclase sobreescribe los pasos sin cambiar la estructura. 
 
-    + **Problema:** Tengo código duplicado en diferentes implementaciones de una misma cosa (ej, hacer minería de datos con archivos pdf, doc, csv...). 
++ **Problema:** Tengo código duplicado en diferentes implementaciones de una misma cosa (ej, hacer minería de datos con archivos pdf, doc, csv...). 
 
-    + **Solucion:** Dividir el algoritmo en diferentes métodos que serán los pasos a seguir, algunos de estos pasos son los que se deberan implementar en la sub clase. Y tener un método que sea el que aplica el algoritmo al completo. 
++ **Solucion:** Dividir el algoritmo en diferentes métodos que serán los pasos a seguir, algunos de estos pasos son los que se deberan implementar en la sub clase. Y tener un método que sea el que aplica el algoritmo al completo. 
 
  
 
 ## Visitor 
 
-    + **Proposito:** Separar los algoritmos de los objetos sobre los que operan. 
++ **Proposito:** Separar los algoritmos de los objetos sobre los que operan. 
 
-    + **Problema:** Querer agregar nuevas funcionalidades a una clase que ya esta hecha y que no tendría sentido su implementar dicha funcionalidad en la clase. 
++ **Problema:** Querer agregar nuevas funcionalidades a una clase que ya esta hecha y que no tendría sentido su implementar dicha funcionalidad en la clase. 
 
-    + **Solucion:** Colocar la nueva funcionalidad en una clase separada, visitante, y cada objeto que tenga que implementar la funcionalidad se le pasara como parametro a una función que hará dicha funcionalidad. 
++ **Solucion:** Colocar la nueva funcionalidad en una clase separada, visitante, y cada objeto que tenga que implementar la funcionalidad se le pasara como parametro a una función que hará dicha funcionalidad. 
 
 USOS: Cuando tenemos una jerarquía de clases y quiero realizar operaciones sobre todos los elementos de la jerarquía. 
  
