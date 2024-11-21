@@ -72,12 +72,14 @@ ASSERT_EQ(3, count); 
 
 - **Afirmaciones String:** 
 
-Existen afirmaciones específicas para string y wchar_t.
+  Existen afirmaciones específicas para string y wchar_t.
+
 * STREQ: Esta assertion se utiliza para verificar si dos cadenas de caracteres son iguales.     
 * STRNE: Esta assertion se utiliza para verificar si dos cadenas de caracteres son diferentes.  
 * STRCASEEQ: Esta assertion se utiliza para comparar dos cadenas de caracteres sin ser sensibles a mayúsculas y minúsculas. Es decir, las cadenas se consideran iguales incluso si hay diferencias en el uso de mayúsculas y minúsculas.
 
-- **Afirmaciones Excepciones**: ¿Cómo comprobar que una función lanzo o no una excepción? Existen afirmaciones especificas para estos casos.
+- **Afirmaciones Excepciones**: 
+  ¿Cómo comprobar que una función lanzo o no una excepción? Existen afirmaciones especificas para estos casos.
 
 * TRHOW(statement, exception): Esta assertion se utiliza para verificar que una expresión o función arroje una excepción determinada.     
 * ANY_THROWS*(statement): Esta assertion se utiliza para verificar que una expresión o función arroje cualquier tipo de excepción.
