@@ -61,7 +61,7 @@ ASSERT_EQ(3, count); 
 
 - **Tipos de Afirmaciones:** 
 
-*     TRUE: Esta afirmación verifica que la condición proporcionada sea verdadera. Si la condición es falsa, la prueba fallará. 
+* TRUE: Esta afirmación verifica que la condición proporcionada sea verdadera. Si la condición es falsa, la prueba fallará. 
 *     FALSE: Esta afirmación verifica que la condición proporcionada sea falsa. Si la condición es verdadera, la prueba fallará. 
 *     EQ Esta afirmación verifica que dos valores dados sean iguales. Si los valores no son iguales, la prueba fallará. 
 *     NE: Esta afirmación verifica que dos valores dados no sean iguales. Si los valores son iguales, la prueba fallará. 
