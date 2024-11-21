@@ -175,10 +175,8 @@ ASSERT_EQ(7.5, account.getBalance()); 
 
 ### Test Parametrizados
 
-- Útiles cuando el cuerpo del test coincide, pero los valores introducidos son diferentes. 
-- Uso de plantillas, evitando la replicación del código. 
-- Macro -->  
-    - **TEST_P** 
+  Útiles cuando el cuerpo del test coincide, pero los valores introducidos son diferentes. Uso de plantillas, evitando la replicación del código. **TEST_P**.
+
 - Declarar como public SetUpTestCase y TearDownTestCase 
 - Para generar macro -->  
     - **INSTANTIATE_TEST_SUITE_P** 
