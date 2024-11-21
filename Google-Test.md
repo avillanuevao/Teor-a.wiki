@@ -79,6 +79,7 @@ ASSERT_EQ(3, count); 
 * STRCASEEQ: Esta assertion se utiliza para comparar dos cadenas de caracteres sin ser sensibles a mayúsculas y minúsculas. Es decir, las cadenas se consideran iguales incluso si hay diferencias en el uso de mayúsculas y minúsculas.
 
 - **Afirmaciones Excepciones**: 
+
   ¿Cómo comprobar que una función lanzo o no una excepción? Existen afirmaciones especificas para estos casos.
 
 * TRHOW(statement, exception): Esta assertion se utiliza para verificar que una expresión o función arroje una excepción determinada.     
