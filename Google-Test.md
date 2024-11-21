@@ -86,11 +86,12 @@ ASSERT_EQ(3, count); 
 * ANY_THROWS*(statement): Esta assertion se utiliza para verificar que una expresión o función arroje cualquier tipo de excepción.
 * EXPECT_NO_THROW(statement): Esta assertion se utiliza para verificar que una expresión o función NO arroje ninguna excepción.
 
-## Fixture: Eliminar código redundante
+## Eliminar código redundante
 
-### Introducción a Test Fixtures
+### Test Fixtures
 
-- Text Fixtures permite escribir test mediante la reutilización del código. Siendo realmente útil cuando el entorno de los test son similares. 
+  Test Fixtures permite escribir test mediante la reutilización del código. Siendo realmente útil cuando el entorno de los test son similares. **TEST_F**.
+ 
 - Funciones existentes:
     - SetUp 
         - Llamada antes de cada test. 
@@ -100,9 +101,6 @@ ASSERT_EQ(3, count); 
         - Llamada antes y después del test. 
     - TearDownTestCase 
         - Llamada antes y después del test.  
-- Macro utilizada -->  
-    - **TEST_F**
-### Test Fixture
 
 - Pueden darse ocasiones en las que en diversos test se haga uso del mismo código, por ello, es interesante hacer uso de Test Fixture. 
 - La inclusión de AccountTestFixture en los TEST_F permite el uso automático de las funciones definidas.
