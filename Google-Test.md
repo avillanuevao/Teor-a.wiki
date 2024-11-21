@@ -86,4 +86,137 @@ ASSERT_EQ(3, count); 
 * ANY_THROWS*(statement): Esta assertion se utiliza para verificar que una expresión o función arroje cualquier tipo de excepción.
 * EXPECT_NO_THROW(statement): Esta assertion se utiliza para verificar que una expresión o función NO arroje ninguna excepción.
 
+## Fixture: Eliminar código redundante
 
+### Introducción a Test Fixtures
+
+- Text Fixtures permite escribir test mediante la reutilización del código. Siendo realmente útil cuando el entorno de los test son similares. 
+- Funciones existentes:
+    - SetUp 
+        - Llamada antes de cada test. 
+    - TearDown 
+        - Llamada después de cada test. 
+    - SetUpTestCase 
+        - Llamada antes y después del test. 
+    - TearDownTestCase 
+        - Llamada antes y después del test.  
+- Macro utilizada -->  
+    - **TEST_F**
+### Test Fixture
+
+- Pueden darse ocasiones en las que en diversos test se haga uso del mismo código, por ello, es interesante hacer uso de Test Fixture. 
+- La inclusión de AccountTestFixture en los TEST_F permite el uso automático de las funciones definidas.
+
+```
+class Account 
+{ 
+public: 
+Account(); 
+void deposit(double sum); 
+void withdraw(double sum); 
+double getBalance() const; 
+
+private: 
+double mBalance; 
+} 
+```
+
+```
+TEST(AccountTest, TestDeposit) 
+{ 
+account account; 
+account.deposit(10.5); 
+ASSERT_EQ(10.5, account.getBalance()); 
+} 
+
+TEST(AccountTest, TestDeposit) 
+{ 
+account account; 
+account.deposit(10.5); 
+Account.withdraw(3); 
+ASSERT_EQ(7.5, account.getBalance()); 
+}
+```
+
+```
+class AccountTestFixture: public testing::Test 
+{ 
+public: 
+void SetUp() override; 
+void TearDown() override; 
+static void SetUpTestCase override; 
+static void TearDownTestCase(); 
+
+protected: 
+Account account; 
+} 
+
+void AccountTestFixture::SetUp() 
+{ 
+Account.deposit(10.5); 
+} 
+
+void AccountTestFixture::TearDown() 
+{ 
+}
+```
+
+```
+TEST_F(AccountTestFixture, TestDeposit) 
+{ 
+ASSERT_EQ(7.5, account.getBalance()); 
+}
+```
+
+- Por cada Test Case un nuevo objeto Fixture es creado. Por tanto, el flujo seguido es el siguiente: 
+    - Llama al constructor Fixture 
+    - Llamada a SetUp 
+    - Llama al cuerpo del test 
+    - Llamada a TearDown 
+    - Llamada al destructor Fixture 
+
+### Test Parametrizados
+
+- Útiles cuando el cuerpo del test coincide, pero los valores introducidos son diferentes. 
+- Uso de plantillas, evitando la replicación del código. 
+- Macro -->  
+    - **TEST_P** 
+- Declarar como public SetUpTestCase y TearDownTestCase 
+- Para generar macro -->  
+    - **INSTANTIATE_TEST_SUITE_P** 
+- Posibles generadores --> 
+    - Range --> Range(begin, end[, step]) 
+    - Values --> Values(x1, x2, xn) 
+    - ValuesIn --> ValuesIn(containers & iterators) 
+    - Bool --> True & False 
+    - Combine --> Combine(gen1, gen2, genn)
+
+```
+class Validator 
+{ 
+public: 
+Validator(int low, int high); 
+Bool isRange(int valueToTest); 
+
+private: 
+int mLow, mHigh; 
+}
+```
+
+```
+class ValidatorFixture: public testing::TestWithParam<int> 
+{ 
+public: 
+private: 
+protected: 
+Validator mValidator(5, 10) 
+} 
+
+TEST_P(ValidatorFixture, TestInRange 
+{ 
+int param = GetParam(); 
+bool isInside = mValidator.inRange(param); 
+ASSERT_TRUE(isInside); 
+} 
+
+INSTANTIATE_TEST_CASE_P(InRangeTreu, ValidatorFixture, testing::Values(4, 5, 6, 7, 8, 9, 10));
