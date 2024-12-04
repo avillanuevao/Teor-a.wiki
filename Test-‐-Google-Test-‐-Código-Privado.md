@@ -8,7 +8,6 @@ https://google.github.io/googletest/reference/testing.html (en el apartado de fr
 ```
 #include <gtest/gtest.h>
 
-// Clase bajo prueba
 class MiClase {
 public:
     explicit MiClase(int valor) : valor_privado(valor) {}
