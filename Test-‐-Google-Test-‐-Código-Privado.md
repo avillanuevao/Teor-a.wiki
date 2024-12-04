@@ -1,3 +1,5 @@
+https://google.github.io/googletest/reference/testing.html (en el apartado de friend_test y testing private code)
+
 ### ¿Qué es `FRIEND_TEST`?
 
 `FRIEND_TEST` es una macro de Google Test que permite declarar pruebas específicas como amigas de una clase. Esto significa que esas pruebas tendrán acceso directo a los métodos y atributos privados o protegidos de la clase bajo prueba.
