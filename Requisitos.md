@@ -17,3 +17,8 @@ Los **requisitos no funcionales** describen las **características de calidad** 
 - El sistema debe ser capaz de procesar 1,000 transacciones por segundo.
 - La aplicación debe ser accesible desde dispositivos móviles y de escritorio.
 - El tiempo de respuesta de la aplicación no debe superar los 2 segundos para una búsqueda en la base de datos.
+
+### Resumen de diferencias:
+
+- **Funcionales**: Especifican **qué** debe hacer el sistema.
+- **No Funcionales**: Especifican **cómo** debe hacer el sistema esas funciones, asegurando cualidades como rendimiento, seguridad, etc.
