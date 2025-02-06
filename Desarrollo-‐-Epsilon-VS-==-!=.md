@@ -13,7 +13,6 @@ Los números de punto flotante (float, double) pueden experimentar errores de pr
     }
     
     return 0;
-}
 `
 
 Este enfoque garantiza que las pequeñas diferencias debido a errores numéricos no afecten la comparación.
