@@ -5,20 +5,21 @@ En C++, la comparación de números extremadamente grandes o pequeños puede pre
 Los números de punto flotante (float, double) pueden experimentar errores de precisión debido a su representación binaria. Por esta razón, en lugar de comparar directamente con == o !=, es recomendable utilizar un umbral de tolerancia (epsilon).
 
 `
+#include <iostream>
+#include <cmath>
 
+int main() {
+    double a = 0.1 * 3;
+    double b = 0.3;
+    double epsilon = 1e-9;  // Margen de error permitido
 
-int main() 
-    {
-    long double x = 1.0e-100L;
-    long double y = 1.0e-100L;
-    
-    if (std::fabs(x - y) < 1e-110L) {
-        std::cout << "Valores casi iguales\n";
-    }
-    
+    if (std::fabs(a - b) < epsilon)
+        std::cout << "Son aproximadamente iguales\n";
+    else
+        std::cout << "No son iguales\n";
     return 0;
+}
 
-    }
 `
 
 Este enfoque garantiza que las pequeñas diferencias debido a errores numéricos no afecten la comparación.
