@@ -36,6 +36,4 @@ Representan la comunicación entre los objetos y se ilustran con **flechas etiqu
 
 ## **Ejemplo: Agregar Registro de Persona**
 
-### Ejemplo Agregar Registro de Persona
-
 ![](https://raw.githubusercontent.com/avillanuevao/Teor-a/refs/heads/main/Imagen/DiagramaColaboracion.png)
