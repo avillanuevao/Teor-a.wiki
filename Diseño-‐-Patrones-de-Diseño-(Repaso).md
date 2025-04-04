@@ -9,31 +9,26 @@ No abiertos a la extensibilidad.
 
 ### Singleton
 
-- **Motivación**: Compartir entre clases una única instancia en el sistema.
 - **Intención**: Asegurar que una clase tenga una única instancia y proveer un punto de acceso global.
 - **Problema que soluciona**: Evitar la creación de múltiples instancias de una clase, lo que puede llevar a inconsistencias y uso innecesario de recursos.
 
 ### Facade
 
-- **Motivación**: Reducir el número de responsabilidades, reducir el acoplamiento.
 - **Intención**: Proveer una interfaz unificada a un conjunto de interfaces de un subsistema definiendo una interfaz de más alto nivel que hace más fácil de usar el subsistema.
 - **Problema que soluciona**: Simplificar la interacción con un sistema complejo, reduciendo el acoplamiento entre el sistema y sus clientes.
 
 ### Flyweight
 
-- **Motivación**: Aumentar rendimiento, reducir memoria utilizada.
 - **Intención**: Promocionar la compartición para soportar un gran número de objetos de grano fino eficientemente.
 - **Problema que soluciona**: Reducir el uso de memoria cuando se manejan grandes cantidades de objetos similares.
 
 ### Adapter
 
-- **Motivación**: Compatibilidad entre elementos incompatibles.
 - **Intención**: Convertir la interfaz de una clase en otra interfaz que el cliente espera permitiendo trabajar clases conjuntamente que no podrían de otra manera por incompatibilidad de sus interfaces.
 - **Problema que soluciona**: Permitir que clases con interfaces incompatibles trabajen juntas.
 
 ### Memento
 
-- **Motivación**: Permite la existencia de versiones sin la necesidad de registrarlo.
 - **Intención**: Sin violar la encapsulación capturar y externalizar el estado interno de un objeto de tal forma que el objeto puede ser restaurado a este estado después.
 - **Problema que soluciona**: Permitir la restauración del estado de un objeto sin violar su encapsulación.
 
